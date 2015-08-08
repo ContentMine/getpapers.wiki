@@ -2,7 +2,7 @@ Getpapers users should be careful to understand the law as it applies to their c
 
 We have compiled some information and links that may be helpful. However, please note that you are responsible for ensuring you understand the applicable laws. We cannot be responsible for errors in the information provided here. If in doubt, consult a legal expert.
 
-Countries:
+## Countries:
 
 - UK
 - Ireland
@@ -13,6 +13,6 @@ Countries:
 - USA
 - Canada
 
-Useful guides:
+## General summaries and guides:
 
 - Study by De Wolf & Partners on the legal framework of text and data mining (TDM), carried out for the European Commission in March 2014 ([PDF](http://ec.europa.eu/internal_market/copyright/docs/studies/1403_study2_en.pdf))
