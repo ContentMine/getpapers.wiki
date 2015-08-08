@@ -7,6 +7,11 @@ We have compiled some information and links that may be helpful. However, please
 - UK
 - Japan
 
+## Countries with proposed copyright exceptions:
+
+- Ireland
+- EU
+
 ## Countries with permissive interpretations of 'fair use' that might allow content mining:
 
 - Israel
