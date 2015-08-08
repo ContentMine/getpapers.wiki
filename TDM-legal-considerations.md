@@ -2,14 +2,14 @@ Getpapers users should be careful to understand the law as it applies to their c
 
 We have compiled some information and links that may be helpful. However, please note that you are responsible for ensuring you understand the applicable laws. We cannot be responsible for errors in the information provided here. If in doubt, consult a legal expert.
 
-## Countries:
+## Countries with copyright exceptions for content mining:
 
 - UK
-- Ireland
-- Israel
 - Japan
-- South Korea
-- Russia
+
+## Countries with permissive interpretations of 'fair use' that might allow content mining:
+
+- Israel
 - USA
 - Canada
 
